@@ -1,0 +1,7 @@
+{
+  "name": "Registro de Viajes SSPI",
+  "description": "Una aplicación para registrar salidas y reparaciones de tractocamiones, incluyendo fotos, checklists y firmas. Este prototipo gestiona los datos en el estado local de la aplicación.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
